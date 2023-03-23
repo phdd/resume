@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "jsonresume-theme-stackoverflowed": "^1.1.5",
+    "resume-cli": "^3.0.8"
+  },
+  "name": "resume",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "validate": "resume validate --resume ./resume.json",
+    "serve": "resume serve --resume ./resume.json --theme stackoverflowed",
+    "export": "resume export --resume ./resume.json --theme stackoverflowed",
+    "pdf": "$npm_execpath run export -- --format pdf \"./$(date +'%Y-%m-%d').pdf\"",
+    "html": "$npm_execpath run export -- --format html \"./$(date +'%Y-%m-%d').html\""
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

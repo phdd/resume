@@ -1,0 +1,553 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
+  "basics": {
+    "name": "Peter Heisig",
+    "label": "Softwareingenieur und Berater",
+    "email": "peter@heisig.rocks",
+    "image": "https://sit.institute/images/team/peter.jpg",
+    "url": "https://peter.heisig.rocks",
+    "location": {
+      "city": "Dresden"
+    },
+    "summary": "Als erfahrener Softwareingenieur unterstütze ich herausfordernde Projekte und entwickle individuelle Lösungen. Ich arbeite gern agil und nutze hauptsächlich GitHub und Derivate für meine Arbeit. Während ich im Backend bevorzugt Java in Verbindung mit dem Spring Framework verwende, bestehen meine Frontends oft aus TypeScript und Vue.js. Continuous Integration und Delivery, sowie das Monitoring verteilter Anwendungen verstehe ich als Entwickler als selbstverständliche Skills.",
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "phdd",
+        "url": "https://github.com/phdd"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "peter-heisig",
+        "url": "https://www.linkedin.com/in/peter-heisig"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": "Konzepte",
+      "keywords": ["OOP", "TDD", "UML", "SysML", "RDBMS", "No-SQL", "ETL", "DevOps", "CI/CD", "BPMN"]
+    },
+    {
+      "name": "Sprachen",
+      "keywords": ["Java", "TypeScript", "Python",
+        "SQL", "Cypher", "InfluxQL", "JavaScript", "HTML", "CSS"]
+    },
+    {
+      "name": "Backend",
+      "keywords": ["Spring", "Supabase"]
+    },
+    {
+      "name": "Frontend",
+      "keywords": ["Vaadin", "Vue.js", "React.js", "Ionic", "Streamlit"]
+    },
+    {
+      "name": "Storage",
+      "keywords": ["PostgreSQL", "MySQL/MariaDB", "Neo4j",
+        "InfluxDB", "MongoDB", "Elasticsearch"]
+    },
+    {
+      "name": "Softwarequalität",
+      "keywords": ["jUnit", "Jest", "Spock", "Playwright", "Vitest",
+        "SonarQube"]
+    },
+    {
+      "name": "DevOps",
+      "keywords": ["Docker", "Swarm", "Kibana", "Prometheus", "Keycloak",
+        "Apache Hadoop", "GitHub Actions", "Jenkins", "Maven", "Gradle"]
+    },
+    {
+      "name": "Workflows",
+      "keywords": ["Apache NiFi", "Kedro", "OpenHAB"]
+    },
+    {
+      "name": "Machine Learning",
+      "keywords": ["Scikit-lean", "TensorFlow", "MLflow"]
+    },
+    {
+      "name": "Plattformen",
+      "keywords": ["JVM", "Node.js", "Deno", "Linux", "Android"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Web-App Bestandsdatenverwaltung",
+      "type": "Infrastrukturmanagement, Softwaredesign & -entwicklung",
+      "roles": ["Projektleiter", "Entwickler", "DevOps"],
+      "description": "Front- und Backend für eine progressive Web App in Verbindung mit der Apache NiFi Workflow-Engine zum Import und Export von Artikeldaten und Orchestrierung der verteilten Infrastruktur.",
+      "keywords": [
+        "HTML",
+        "TypeScript",
+        "CSS",
+        "SQL",
+        "Deno",
+        "JavaScript",
+        "Playwright",
+        "Supabase",
+        "Ionic",
+        "GitHub Actions",
+        "Node.js",
+        "Vue.js",
+        "PostgreSQL",
+        "Docker",
+        "Vitest",
+        "Apache NiFi"
+      ],
+      "startDate": "2021-07-14"
+    },
+    {
+      "name": "beMIND ML",
+      "type": "maschinelles Lernen & Prototyping",
+      "roles": ["Projektleiter", "Data Scientist", "Entwickler", "DevOps"],
+      "description": "Infrastruktur und Prototyp-Entwicklung für maschinelles Lernen auf den im Projekt erhobenen Daten",
+      "keywords": [
+        "Python",
+        "GitHub Actions",
+        "Streamlit",
+        "Scikit-learn",
+        "Docker",
+        "MLflow"
+      ],
+      "startDate": "2022-03-25",
+      "endDate": "2023-01-18"
+    },
+    {
+      "name": "Frontend für industrielle Elektrotechnik",
+      "type": "Softwaredesign & Entwicklung",
+      "roles": ["Projektleiter", "Architekt", "Entwickler", "DevOps"],
+      "description": "Design und Implementierung eines Frontends für elektrotechnische Messtechnik in der Industrie.",
+      "keywords": [
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "Jest",
+        "Node.js",
+        "Vue.js",
+        "XState",
+        "Ionic",
+        "Playwright"
+      ],
+      "startDate": "2022-10-01",
+      "endDate": "2022-11-01"
+    },
+    {
+      "name": "Prototypisches Medizinprodukt",
+      "type": "Softwaredesign & Entwicklung",
+      "roles": ["Architekt", "Entwickler", "DevOps"],
+      "description": "Design und Implementierung eines Zustandsautomaten und Frontend für intelligente Medizintechnik",
+      "keywords": [
+        "TypeScript",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Vue.js",
+        "Jest",
+        "XState",
+        "Docker",
+        "Playwright",
+        "Ionic"
+      ],
+      "startDate": "2021-11-11",
+      "endDate": "2022-06-03"
+    },
+    {
+      "name": "Android-App Migration",
+      "type": "Softwareentwicklung",
+      "roles": ["Projektleiter", "Architekt", "Entwickler"],
+      "description": "Transformation einer Android App zu ihrem hybriden Äquivalent zur Auslieferung auf alle Plattformen.",
+      "keywords": ["Java", "TypeScript", "HTML", "CSS", "Vue.js", "Jest", "Bitbucket Pipelines"],
+      "startDate": "2021-04-01",
+      "endDate": "2022-04-01"
+    },
+    {
+      "name": "AIRCMD",
+      "type": "Infrastrukturmanagement, Softwaredesign, maschinelles Lernen & Prototyping",
+      "roles": ["Architekt", "Entwickler", "DevOps"],
+      "description": "Prototyp für preemptive Maintenance von Pumpsystemen",
+      "keywords": [
+        "Python",
+        "TypeScript",
+        "InfluxQL",
+        "InfluxDB",
+        "React.js",
+        "Grafana",
+        "GitHub Actions",
+        "TensorFlow",
+        "Vue.js",
+        "Prometheus",
+        "Scikit-learn",
+        "Docker"
+      ],
+      "highlights": [
+        "Aggregation, Fusion und Monitoring von Sensordaten",
+        "Auswertung auf Grundlage von ML- Algorithmen und Anomaliedetektion"
+      ],
+      "startDate": "2021-02-01",
+      "endDate": "2022-02-18"
+    },
+    {
+      "name": "SAL ML",
+      "type": "maschinelles Lernen & Prototyping",
+      "roles": ["Projektleiter", "Data Scientist", "Entwickler", "DevOps"],
+      "description": "Prototyp für maschinelles Lernen auf medizinischen Daten zur Krebstherapie",
+      "keywords": [
+        "Python",
+        "Tensorflow",
+        "Scikit-learn",
+        "Streamlit"
+      ],
+      "highlights": [
+        "Analyse des Korpus und Feature Extraktion für das Training",
+        "konfigurierbare ML-Pipeline für supervised und unsupervised Learning"
+      ],
+      "startDate": "2020-10-01",
+      "endDate": "2022-12-08"
+    },
+    {
+      "name": "Hackathon",
+      "type": "Planung, Durchführung, Präsentation",
+      "roles": ["Projektleiter", "Speaker"],
+      "keywords": ["Schulung", "Trello", "Microsoft Teams"],
+      "highlights": [
+        "Workshop zur Anforderungsanalyse",
+        "Planung und Strukturierung der zweitätigen Veranstaltung",
+        "Moderation von Kommunikation und Aufgabenmanagement der Teilnehmer"
+      ],
+      "startDate": "2019-11-15",
+      "endDate": "2019-12-01"
+    },
+    {
+      "name": "Hadoop Big Data ETL",
+      "type": "Prototyping & Workshop",
+      "roles": ["Projektleiter", "Data Scientist", "Entwickler", "DevOps"],
+      "keywords": ["Java", "Scala", "Spring", "Apache Hadoop", "PostgreSQL", "Elasticsearch", "Neo4j"],
+      "description": "Verteilte Datenverarbeitung für Automotive Softwareentwicklung mit Apache Hadoop",
+      "highlights": ["Orchestrierung des ETL-Clusters", "Monitoring der Infrastruktur", "Schulung"],
+      "startDate": "2019-01-01",
+      "endDate": "2019-10-02"
+    },
+    {
+      "name": "Neo4j Graph Editor",
+      "type": "Softwareentwicklung",
+      "roles": ["Entwickler"],
+      "description": "Unterstützung von Rapid Prototyping Graph-basierter Modelle durch die Erweiterung der React.js-Anwendung um grafisches Editieren.",
+      "keywords": ["JavaScript", "Cypher", "CoffeeScript", "HTML/CSS", "React.js", "Docker", "Neo4j"],
+      "url": "https://peter.heisig.rocks/en/posts/neo4j-graph-view-editor",
+      "startDate": "2018-01-01",
+      "endDate": "2018-07-31"
+    },
+    {
+      "name": "Lean Innovation Center",
+      "type": "Softwareentwicklung & Infrastrukturmanagement",
+      "roles": ["Architekt", "Entwickler", "DevOps"],
+      "description": "Installation und Wartung der Docker (Swarm) basierten Servicelandschaft, die Integration des Projektmanagementsystems Taiga in Thunderbird, sowie die Installation der CI-Pipeline zur Qualitätssicherung des Taiga-Forks. Neben der continuous Integration wurde auch die continuous Delivery von Lehrmaterialien unterstützt und das Monitoring der Anwendungen installiert.",
+      "keywords": ["Java", "TypeScript", "JavaScript", "Spring", "Docker", "Swarm", "MongoDB", "Node.js", "React.js", "Keycloak", "Gradle", "Maven"],
+      "url": "https://github.com/st-tu-dresden/lincstack",
+      "startDate": "2017-08-07",
+      "endDate": "2019-01-01"
+    },
+    {
+      "name": "MAPE-K Workflow Feedback Service",
+      "type": "Software-Design & -Entwicklung",
+      "roles": ["Projektleiter", "Architekt", "Entwickler"],
+      "description": "Dieser Dienst implementiert einen Regelkreis für Prozessmodelle und Execution-Engines in cyberphysischen Systemen. Zu den Features zählen die Überwachung und Fehlerkompensation von Workflows in cyber-physischen Systemen, eine Integration von OpenHAB für Monitoring und Execution und  ein ReST-basierter Webservice auf Basis des Spring Frameworks.",
+      "keywords": ["Java", "Cypher", "Gradle", "Neo4j", "Spring", "Docker", "OpenHAB"],
+      "url": "https://github.com/IoTUDresden/feedback-service",
+      "startDate": "2015-09-11",
+      "endDate": "2017-10-06"
+    }
+  ],
+  "work": [
+    {
+      "name": "Freelancing",
+      "position": "Softwareingenieur und Berater",
+      "url": "https://peter.heisig.rocks",
+      "startDate": "2019-05-01"
+    },
+    {
+      "name": "Wandelbots GmbH",
+      "location": "Dresden",
+      "position": "Softwareentwickler",
+      "url": "https://wandelbots.com",
+      "startDate": "2019-02-01",
+      "endDate": "2019-05-01",
+      "highlights": [
+        "Softwareentwicklung verteilter Robotikanwendung",
+        "DevOps/Continous Integration und Testing",
+        "Qualitäts- und Infrastrukturmanagement"
+      ]
+    },
+    {
+      "name": "Technische Universität Dresden",
+      "location": "Dresden",
+      "position": "wissenschaftlicher Mitarbeiter",
+      "url": "https://tu-dresden.de",
+      "startDate": "2017-01-01",
+      "endDate": "2019-05-01",
+      "summary": "",
+      "highlights": [
+        "Lehrauftrag an der Professur für Softwaretechnologie",
+        "Anpassung von Open Source Software für die Verwaltung des Lehrstuhls",
+        "Projektmanagement in Forschung und Lehre",
+        "Management von IT-Infrastruktur"
+      ]
+    },
+    {
+      "name": "Technische Universität Dresden",
+      "location": "Dresden",
+      "position": "wissenschaftliche Hilfskraft",
+      "url": "https://tu-dresden.de",
+      "startDate": "2016-07-01",
+      "endDate": "2016-12-01",
+      "summary": "Softwaredesign und Datenanalyse für die nächste Generation von Manufacturing Execution Systems und Facility Management Cloud.",
+      "highlights": [
+        "CyPhyMan Projektmitglied an der Professur für Softwaretechnologie",
+        "Verantwortlicher des Arbeitspakets zu Data Analytics in MES",
+        "Analyse der Software-Integration von Facility Management und MES",
+        "Konzeptionierung eines cyber-physischen Produktionssystems"
+      ]
+    },
+    {
+      "name": "Unister Holding GmbH",
+      "location": "Dresden",
+      "position": "Softwareentwickler",
+      "startDate": "2011-09-01",
+      "endDate": "2016-12-01",
+      "summary": "Konzeption und Refactoring des Kerns eines Rechners zum Versicherungsvergleich."
+    },
+    {
+      "name": "Technische Universität Dresden",
+      "location": "Dresden",
+      "position": "studentische Hilfskraft",
+      "url": "https://tu-dresden.de",
+      "startDate": "2013-02-01",
+      "endDate": "2016-06-01",
+      "summary": "Softwaredesign und -entwicklung universitärer Projekte.",
+      "highlights": [
+        "Entwickler an der Junior-Professur Software-Engineering ubiquitärer Systeme",
+        "Refactoring der Android-App zur langen Nacht der Wissenschaften",
+        "Refactoring eines Abstraktionsservice für soziale Plattformen auf Basis des Spring-Frameworks",
+        "Erweiterung eines Agendaplanungssystems mit SOAP-basierter Integration des ÖPNV"
+      ]
+    },    
+    {
+      "name": "STRIKE.DESIGN Networks",
+      "location": "Dresden",
+      "position": "Softwareentwickler",
+      "summary": "Konzeption eines App-Backends mit Geoinformationssystem.",
+      "startDate": "2015-10-01",
+      "endDate": "2016-02-01",
+      "highlights": [],
+      "url": "https://strike-design.net"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Retrofitting of Workflow Management Systems with Self-X Capabilities for Internet of Things",
+      "publisher": "Springer",
+      "releaseDate": "2019-01-01",
+      "summary": "The Internet of Things (IoT) introduces various new challenges for business process technologies and workflow management systems (WfMS’s) to be used for managing IoT processes. Especially the interactions with the physical world lead to the emergence of new error sources and unanticipated situations that require a self-adaptive WfMS able to react dynamically to unforeseen situations. Despite a large number of existing WfMS’s, only few systems feature self-x capabilities to be used in the dynamic context of IoT. We present a retrofitting process and generic software component based on the MAPE-K feedback loop to add autonomous capabilities to existing WfMS’s. Using a smart home example process, we show how to retrofit different WfMS’s in an invasive and non-invasive way. Experiments and a brief discussion confirm the feasibility of our retrofitting processes and software component to add self-x capabilities to service-oriented WfMS’s in an IoT context.",
+      "url": "https://doi.org/10.1007/978-3-030-11641-5_34"
+    },
+    {
+      "name": "Toward a framework for self-adaptive workflows in cyber-physical systems",
+      "publisher": "Springer",
+      "releaseDate": "2019-05-01",
+      "summary": "With the establishment of Cyber-physical Systems (CPS) and the Internet of Things, the virtual world of software and services and the physical world of objects and humans move closer together. Despite being a useful means for automation, BPM technologies and workflow systems are yet not fully capable of executing processes in CPS. The effects on and possible errors and inconsistencies in the physical world are not considered by “traditional” workflow engines. In this work we propose a framework for self-adaptive workflows in CPS based on the MAPE-K feedback loop. Within this loop monitoring and analysis of additional sensor and context data is used to check for unanticipated errors in the physical world. Planning and execution of compensation actions restores Cyber-physical Consistency, which leads to an increased resilience of the process execution environment. The framework facilitates the separation of CPS aspects from the “regular” workflow views. We show the feasibility of this approach in a smart home scenario and discuss the application of our approach for legacy BPM systems.",
+      "url": "https://doi.org/10.1007/s10270-017-0639-0"
+    },
+    {
+      "name": "A Framework for Self-adaptive Workflows in Cyber-physical Systems",
+      "publisher": "Gesellschaft für Informatik",
+      "releaseDate": "2019-01-01",
+      "summary": "Workflows can be a useful means to formalize and enact processes among the sensors, actuators, smart objects and humans in Cyber-physical Systems (CPS). However, the dynamic nature of CPS and their resource constraint entities require the workflows and Workflow Management Systems (WfMSes) to be resilient and self-adaptive to deal with unanticipated situations and exceptions. We propose a generic framework based on the MAPE-K feedback loop to add self-management capabilities to WfMSes in the context of CPS. A case study in the smart home domain shows the general applicability of our framework for workflows and various WfMSes.",
+      "url": "https://doi.org/10.18420/se2019-38"
+    },
+    {
+      "name": "PROtEUS++: A Self-managed IoT Workflow Engine with Dynamic Service Discovery",
+      "publisher": "Central European Workshop on Services and their Composition (ZEUS 2017)",
+      "releaseDate": "2017-02-01",
+      "summary": "Despite offering various advantages, the usage of Business Process Management technologies to orchestrate workflows in the Internet of Things (IoT) is still in its infancy. In this work, we demonstrate an extended version of our PROtEUS process execution system for IoT. Besides the processing of sensor streams and interacting with humans, PROtEUS++ is capable of dynamic service invocation as well as selfmanagement to detect and repair errors that happen during process execution. We show the system executing various dynamic and errorprone processes in the Smart Home.",
+      "url": "https://ceur-ws.org/Vol-1826"
+    },
+    {
+      "name": "Abstraktion verteilter Produktionsmaschinen in cyber-physischen Produktionssystemen",
+      "publisher": "Peter Heisig",
+      "releaseDate": "2016-12-01",
+      "url": "https://peter.heisig.rocks/diplom"
+    },
+    {
+      "name": "Enabling Self-adaptive Workflows for Cyber-physical Systems",
+      "publisher": "Springer",
+      "releaseDate": "2016-06-01",
+      "summary": "The ongoing development of Internet of Things technologies leads to the interweaving of the virtual world of software with the physical world. However, applying workflow technologies for automating processes in these Cyber-physical Systems (CPS) poses new challenges as the real world effects of a process have to be verified to provide a consistent view of the cyber and physical world executions. In this work we present a synchronization and adaptation mechanism for processes based on the MAPE-K feedback loop for self-adaptive systems. By applying this loop, sensor and context information can be used to verify the real world effects of workflow execution and adapt the process in case of errors. The approach increases autonomy and resilience of process execution in CPS due to the self-adaptation capabilities. We present generic extensions to process meta-models and execution engines to implement the feedback loop and discuss our approach within a smart home scenario.",
+      "url": "https://doi.org/10.1007/978-3-319-39429-9_1"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technische Universität Dresden",
+      "url": "https://tu-dresden.de",
+      "area": "Informatik",
+      "studyType": "Diplom",
+      "startDate": "2008-10-01",
+      "endDate": "2016-12-01",
+      "score": "1.7"
+    },
+    {
+      "institution": "BSZ Freital",
+      "url": "https://bsz-freital-dippoldiswalde.de",
+      "area": "Informatik",
+      "studyType": "allgm. Hochschulreife",
+      "startDate": "2004-08-01",
+      "endDate": "2008-07-01"
+    }
+  ],
+  "volunteer": [
+    {
+      "position": "Contributor",
+      "startDate": "2018-12-15",
+      "organization": "GitHub",
+      "url": "https://github.com/phdd",
+      "highlights": [
+        "Erweiterung der Docker-Konfiguration für das Projektmanagementsystem Taiga",
+        "Erweiterung eines JavaScript-Plugins für Notizen des Atom Editors",
+        "Erweiterung des Node.js Client-SDK für das OPC-UA Kommunikationsprotokoll",
+        "Erweiterungen/Fehlerbehebung versch. Android Libraries und Tools",
+        "Fehlerbehebung im Dozer Java Bean Mapper"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Deutsch",
+      "fluency": "Muttersprache"
+    },
+    {
+      "language": "Englisch",
+      "fluency": "fließend (C2)"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Informatik",
+      "keywords": ["SW-Engineering", "SW-Architektur", "SW-Qualität",
+        "DevOps", "ML/AI", "Workflows", "Distributed Systems",
+        "Krypto", "Blockchain", "Web 3.0"]
+    },
+    {
+      "name": "Musik",
+      "keywords": ["progressiv", "Jazz", "Klassik", "Funk & Soul", "Band"]
+    },
+    {
+      "name": "Sport",
+      "keywords": ["Klettern", "Radfahren", "Wandern", "Snowboard"]
+    },
+    {
+      "name": "Bildung",
+      "keywords": ["Wissenstransfer", "moderne Schule", "Finanzen", "Entrepreneurship"]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Kommunikation und Gesprächsführung - Aufbaukurs",
+      "issuer": "Zentrum für Weiterbildung, TU Dresden",
+      "date": "2018-12-01"
+    },
+    {
+      "name": "Kommunikation und Gesprächsführung - Grundlagen",
+      "issuer": "Zentrum für Weiterbildung, TU Dresden",
+      "date": "2018-10-01"
+    },
+    {
+      "name": "Körpersprache - unbewusste Botschaften",
+      "issuer": "Zentrum für Weiterbildung, TU Dresden",
+      "date": "2018-06-01"
+    },
+    {
+      "name": "Machine Learning",
+      "issuer": "Coursera",
+      "date": "2013-08-01",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction"
+    }
+  ],
+  "meta": {
+    "theme-stackoverflowed": {
+        "locale": "de-DE",
+        "format": {
+            "date": "MMM yyyy",
+            "location": [
+                "{{city}}, {{region}}",
+                "{{city}}, {{countryNameAlias}}",
+                "{{city}}, {{countryNameOfficial}}",
+                "{{city}}, {{countryCode}}",
+                "{{city}}"
+            ]
+        },
+        "intro": {
+            "avatar": {
+                "hidden": false,
+                "align": "right"
+            }
+        },
+        "section": {
+            "skills": {
+                "break": false,
+                "hidden": false,
+                "order": 1
+            },
+            "work": {
+                "break": false,
+                "hidden": false,
+                "order": 2
+            },
+            "volunteer": {
+                "break": false,
+                "hidden": false,
+                "order": 3
+            },
+            "projects": {
+                "break": false,
+                "hidden": false,
+                "order": 4
+            },
+            "education": {
+                "break": false,
+                "hidden": false,
+                "order": 5
+            },
+            "awards": {
+                "break": false,
+                "hidden": true,
+                "order": 6
+            },
+            "publications": {
+                "break": false,
+                "hidden": false,
+                "order": 7
+            },
+            "languages": {
+                "break": false,
+                "hidden": false,
+                "order": 8
+            },
+            "interests": {
+                "break": false,
+                "hidden": false,
+                "order": 9
+            },
+            "profiles": {
+                "break": false,
+                "hidden": false,
+                "order": 10
+            },
+            "references": {
+                "break": false,
+                "hidden": true,
+                "order": 11
+            }
+        }
+    }
+}
+}
