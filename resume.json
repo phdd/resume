@@ -2,14 +2,14 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
   "basics": {
     "name": "Peter Heisig",
-    "label": "Softwareingenieur und Berater",
-    "email": "peter@heisig.rocks",
+    "label": "Softwareingenieur",
+    "email": "ph@sit.institute",
     "image": "https://sit.institute/images/team/peter.jpg",
     "url": "https://peter.heisig.rocks",
     "location": {
       "city": "Dresden"
     },
-    "summary": "Als erfahrener Softwareingenieur unterstütze ich herausfordernde Projekte und entwickle individuelle Lösungen. Ich arbeite gern agil und nutze hauptsächlich GitHub und Derivate für meine Arbeit. Während ich im Backend bevorzugt Java in Verbindung mit dem Spring Framework verwende, bestehen meine Frontends oft aus TypeScript und Vue.js. Continuous Integration und Delivery, sowie das Monitoring verteilter Anwendungen verstehe ich als Entwickler als selbstverständliche Skills.",
+    "summary": "Als erfahrener Softwareingenieur beschäftige ich mich mit generativen KI-Modellen und deren Integration in innovative Softwarelösungen. Meine Frontends basieren überwiegend auf Open Source Komponenten oder werden als Nuxt-Anwendungen mit Vue.js umgesetzt. Ich arbeite gern agil und nutze hauptsächlich GitHub und Derivate für meine Arbeit. Continuous Integration und Delivery, sowie das Monitoring verteilter Anwendungen verstehe ich als Entwickler als selbstverständliche Skills.",
     "profiles": [
       {
         "network": "GitHub",
@@ -35,11 +35,11 @@
     },
     {
       "name": "Backend",
-      "keywords": ["Spring", "Supabase"]
+      "keywords": ["Spring", "Supabase", "Nuxt"]
     },
     {
       "name": "Frontend",
-      "keywords": ["Vaadin", "Vue.js", "React.js", "Ionic", "Streamlit"]
+      "keywords": ["Vaadin", "Vue", "Ionic", "Streamlit", "Nuxt"]
     },
     {
       "name": "Storage",
@@ -53,8 +53,7 @@
     },
     {
       "name": "DevOps",
-      "keywords": ["Docker", "Swarm", "Kibana", "Prometheus", "Keycloak",
-        "Apache Hadoop", "GitHub Actions", "Jenkins", "Maven", "Gradle"]
+      "keywords": ["Docker", "Keycloak", "Apache Hadoop", "GitHub Actions", "Terraform", "n8n"]
     },
     {
       "name": "Workflows",
@@ -62,11 +61,15 @@
     },
     {
       "name": "Machine Learning",
-      "keywords": ["Scikit-lean", "TensorFlow", "MLflow"]
+      "keywords": ["Scikit-lean", "TensorFlow", "MLflow", "LangChain", "LangGraph"]
     },
     {
       "name": "Plattformen",
       "keywords": ["JVM", "Node.js", "Deno", "Linux", "Android"]
+    },
+    {
+      "name": "Monitoring",
+      "keywords": ["Grafana", "Prometheus", "Kibana"]
     }
   ],
   "projects": [
@@ -259,6 +262,12 @@
     }
   ],
   "work": [
+    {
+      "name": "sit.institute GmbH",
+      "position": "Geschäftsführer",
+      "url": "https://sit.institute",
+      "startDate": "2023-01-01"
+    },
     {
       "name": "Freelancing",
       "position": "Softwareingenieur und Berater",
